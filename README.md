@@ -12,6 +12,7 @@ O projeto simula o almoxarifado de uma empresa fictícia, a Conecta Log Serviço
 - registrar entradas e saídas;
 - ver o saldo e o status de cada item (CRÍTICO, REPOR ou OK);
 - saber o que repor e quanto comprar;
+- classificar os produtos na curva ABC pelo valor consumido;
 - acompanhar tudo no dashboard, com seletor de mês.
 
 A planilha tem as abas Dashboard, Produtos, Movimentações, Estoque, Relatórios e Leia-me. Na aba Leia-me estão o guia de uso e as fórmulas explicadas.
@@ -22,6 +23,7 @@ A planilha tem as abas Dashboard, Produtos, Movimentações, Estoque, Relatório
 - Valor em estoque = saldo × custo unitário
 - CRÍTICO quando o saldo é 0 ou menos, REPOR quando é menor ou igual ao mínimo, OK nos outros casos
 - Sugestão de compra = estoque máximo − saldo
+- Curva ABC: valor consumido = saídas × custo. Os itens que somam os primeiros 80% do consumo são A, os 15% seguintes são B e o resto é C
 
 ## Como usar
 
@@ -30,13 +32,16 @@ A planilha tem as abas Dashboard, Produtos, Movimentações, Estoque, Relatório
 3. Cadastre produtos na aba Produtos e registre entradas e saídas na aba Movimentações.
 4. Veja o resultado nas abas Estoque e Dashboard.
 
-As células brancas são para digitar. As cinza-azuladas têm fórmula e não devem ser editadas.
+As células brancas são para digitar. As cinza-azuladas têm fórmula e ficam bloqueadas. As abas estão protegidas sem senha; para estudar uma fórmula, use Revisão > Desproteger Planilha.
+
+A validação recusa saídas maiores que o saldo do produto na data e datas futuras.
 
 ## O que quero melhorar
 
-- Proteger as células com fórmula
-- Bloquear saídas maiores que o saldo
-- Fazer a curva ABC
+- Giro de estoque e cobertura em dias
+- Lista de itens parados há 60 ou 90 dias
+- Custo médio ponderado
+- Versão do dashboard em Power BI
 
 ## Aviso
 
